@@ -2,13 +2,20 @@
 
 ทดลองตรวจสลิปธนาคารและ TrueMoney สร้าง QR พร้อมเพย์ และดูตัวอย่าง Queue API บนเครื่องของคุณ เลือกได้ 11 API พร้อมแท็บ Request และ Response ที่คัดลอกได้
 
-[คู่มือ API](https://slip2go.com/guide/api-documentation/rest-api/qr-code) · [คู่มือ Queue](https://slip2go.com/guide/api-documentation/queue-api/qr-code) · [ตัวอย่างภาษาอื่น](../README.md)
+[ดาวน์โหลด PHP ZIP](https://github.com/Slip2Go/slip2go-example-php/archive/refs/heads/main.zip) · [คู่มือ API](https://slip2go.com/guide/api-documentation/rest-api/qr-code) · [คู่มือ Queue](https://slip2go.com/guide/api-documentation/queue-api/qr-code) · [ตัวอย่างภาษาอื่น](https://github.com/Slip2Go/slip2go-examples)
 
 ## เปิดในเครื่อง
 
 ใช้ PHP CLI 8.2 ขึ้นไป โหมด Test ใช้ PHP ที่ติดตั้งไว้ได้เลย ส่วน Live ต้องเปิดส่วนขยาย cURL ด้วย ทั้งสองโหมดรันได้โดยไม่ต้องติดตั้ง Composer หรือ Node.js
 
-เปิด Terminal ในโฟลเดอร์ `php` ที่มีไฟล์ `router.php` แล้วรัน
+ดาวน์โหลดโปรเจกต์ด้วย Git
+
+```sh
+git clone https://github.com/Slip2Go/slip2go-example-php.git
+cd slip2go-example-php
+```
+
+หากดาวน์โหลด ZIP ให้แตกไฟล์แล้วเปิด Terminal ในโฟลเดอร์ที่มี `router.php` จากนั้นเริ่มเซิร์ฟเวอร์ด้วยคำสั่งต่อไปนี้
 
 ```sh
 php -v
@@ -115,4 +122,4 @@ function verifyOrder(string $qrCode, string $orderAmount): array
 
 ## English quick start
 
-Run the server command above from the `php` directory with PHP CLI 8.2 or newer. Open [the local playground](http://127.0.0.1:3392) in a modern browser. Test mode uses synthetic receipts. Run `php test/run.php` for offline checks. Live mode requires the PHP cURL extension, your Connect URL and the matching REST or Queue key. Requests may consume quota. Keep credentials and receipts private.
+Run the server command above from the repository root with PHP CLI 8.2 or newer. Open [the local playground](http://127.0.0.1:3392) in a modern browser. Test mode uses synthetic receipts. Run `php test/run.php` for offline checks. Live mode requires the PHP cURL extension, your Connect URL and the matching REST or Queue key. Requests may consume quota. Keep credentials and receipts private.
